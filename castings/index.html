@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>ActingLinks — Castings</title><link data-dc-tpl="1" href="https://fonts.googleapis.com/css2?family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><style data-dc-design-system-vars="">@layer{:root{--bg-stage:#1c0e2c;--surface-section-a:#170b28;--surface-section-b:#1a0e2a;--surface-section-c:#150b22;--surface-footer:#12081f;--surface-card:#0e0817;--surface-topbar:#0d0714;--gradient-deep:#0a0512;--surface-note:#fff8f6;--text-primary:#ffffff;--text-muted:#d9c3d0;--accent-signal:#fdc005;--accent-guide:#f68318;--shadow-tile:0 16px 34px rgba(0,0,0,.5);--shadow-logo:0 18px 40px rgba(0,0,0,.55);--shadow-gallery:0 26px 54px rgba(0,0,0,.55);--shadow-note:0 14px 30px rgba(0,0,0,.5);--space-1:6px;--space-2:9px;--space-3:22px;--space-4:24px;--space-5:28px;--space-6:32px;--space-section-x:72px;--space-section-y-desktop:96px;--space-section-y-mobile:64px;--space-card-padding:26px;--radius-xs:2px;--radius-sm:4px;--radius-md:6px;--radius-lg:14px;--radius-xl:16px;--radius-card:18px;--radius-pill:26px;--radius-circle:50%;--font-guion:'Special Elite', cursive;--font-bitacora:'Courier Prime', monospace;--font-cuerpo:'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;--text-h1:400 1.58rem/1.22 var(--font-guion);--text-h2:400 2.2rem/1.32 var(--font-guion);--text-cta:400 1.1rem/1.4 var(--font-guion);--text-eyebrow:400 0.72rem/1.4 var(--font-bitacora);--text-sub:400 0.84rem/1.5 var(--font-bitacora);--text-stat:400 1.05rem/1.4 var(--font-bitacora);--text-label:400 0.6rem/1.4 var(--font-bitacora);--text-body:400 0.86rem/1.75 var(--font-bitacora);}}</style><style data-dc-tpl="2">
+  html{ scroll-behavior: smooth; }
+  body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: #0a0512; color: #ffffff; }
+  a { color: inherit; text-decoration: none; }
+  @view-transition{ navigation: auto; }
+  ::view-transition-group(*){ animation-duration: .6s; animation-timing-function: cubic-bezier(.2,.8,.2,1); }
+  :root{
+    --grain: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nMjAwJz4KPGZpbHRlciBpZD0nbic+CjxmZVR1cmJ1bGVuY2UgdHlwZT0nZnJhY3RhbE5vaXNlJyBiYXNlRnJlcXVlbmN5PScwLjg1JyBudW1PY3RhdmVzPScyJyBzdGl0Y2hUaWxlcz0nc3RpdGNoJyByZXN1bHQ9J25vaXNlJy8+CjxmZUNvbG9yTWF0cml4IGluPSdub2lzZScgdHlwZT0nc2F0dXJhdGUnIHZhbHVlcz0nMCcgcmVzdWx0PSdncmF5Jy8+CjxmZUNvbXBvbmVudFRyYW5zZmVyIGluPSdncmF5Jz4KPGZlRnVuY1IgdHlwZT0nbGluZWFyJyBzbG9wZT0nMC4xNicgaW50ZXJjZXB0PScwLjQ2Jy8+CjxmZUZ1bmNHIHR5cGU9J2xpbmVhcicgc2xvcGU9JzAuMTYnIGludGVyY2VwdD0nMC40NicvPgo8ZmVGdW5jQiB0eXBlPSdsaW5lYXInIHNsb3BlPScwLjE2JyBpbnRlcmNlcHQ9JzAuNDYnLz4KPC9mZUNvbXBvbmVudFRyYW5zZmVyPgo8L2ZpbHRlcj4KPHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsdGVyPSd1cmwoI24pJy8+Cjwvc3ZnPg==");
+  }
+  @keyframes floatBob{ 0%,100%{ translate:0 0; } 50%{ translate:0 -7px; } }
+  .hover-float{ animation: floatBob var(--dur, 4.8s) ease-in-out infinite; }
+  .al-nav{ position:fixed; z-index:120; top:14px; left:50%; translate:-50% 0; width:min(480px, calc(100% - 24px)); display:flex; align-items:center; gap:10px; padding:9px 10px 9px 18px; border-radius:26px; background:rgba(28,14,44,.55); -webkit-backdrop-filter:blur(20px) saturate(160%); backdrop-filter:blur(20px) saturate(160%); border:1px solid rgba(232,96,0,.35); box-shadow:0 16px 36px -16px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.06); transition:background .3s ease, border-radius .3s ease; }
+  .al-nav:has(.al-nav-check:checked){ background:rgba(17,9,28,.97); -webkit-backdrop-filter:blur(26px) saturate(160%); backdrop-filter:blur(26px) saturate(160%); border-radius:24px; }
+  .al-nav-check{ display:none; }
+  .al-nav-logo{ display:flex; align-items:center; text-decoration:none; flex:0 0 auto; white-space:nowrap; }
+  .al-nav-logo img{ display:block; height:34px; width:auto; }
+  .al-nav-links{ list-style:none; margin:0 auto 0 14px; padding:0; display:flex; align-items:center; gap:2px; overflow-x:auto; scrollbar-width:none; min-width:0; }
+  .al-nav-links::-webkit-scrollbar{ display:none; }
+  .al-nav-links li{ flex:0 0 auto; }
+  .al-nav-links a{ display:flex; align-items:center; gap:7px; padding:8px 11px; border-radius:999px; text-decoration:none; color:#d9c3d0; font-family:'Courier Prime',monospace; font-size:.68rem; letter-spacing:.03em; text-transform:uppercase; white-space:nowrap; transition:color .25s ease, background .25s ease; }
+  .al-nav-links a:hover{ color:#fff8f6; background:rgba(232,96,0,.16); }
+  .al-nav-links a svg{ flex:0 0 auto; }
+  .al-nav-links a.is-current{ color:#f0a828; background:rgba(232,96,0,.14); }
+  .al-nav-burger{ display:none; flex:0 0 auto; align-items:center; justify-content:center; width:38px; height:38px; border-radius:50%; cursor:pointer; background:rgba(232,96,0,.16); color:#fff8f6; margin-left:auto; }
+  .al-nav-burger .icon-close{ display:none; }
+  .al-nav-check:checked ~ .al-nav-burger .icon-burger{ display:none; }
+  .al-nav-check:checked ~ .al-nav-burger .icon-close{ display:block; }
+  @media (max-width:760px){
+    .al-nav{ flex-wrap:wrap; }
+    .al-nav-burger{ display:flex; }
+    .al-nav-links{ display:none; }
+    .al-nav-check:checked ~ .al-nav-links{ display:flex; flex-direction:column; align-items:stretch; order:3; flex:0 0 100%; width:100%; margin:10px 0 0 0; gap:2px; border-top:1px solid rgba(232,96,0,.25); padding-top:10px; }
+    .al-nav-check:checked ~ .al-nav-links a{ padding:12px 10px; gap:13px; font-size:.78rem; }
+  }
+  @media (max-width:520px){
+    .al-nav{ width:calc(100% - 16px); top:10px; padding:7px 8px 7px 14px; }
+  }
+  .cast-badge{ display:inline-flex; align-items:center; gap:8px; padding:7px 18px; border-radius:999px; border:1px solid rgba(240,168,40,.5); background:rgba(240,168,40,.08); font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.12em; text-transform:uppercase; color:#f0a828; }
+  .cast-badge .dot{ width:7px; height:7px; border-radius:50%; background:#f0a828; box-shadow:0 0 10px rgba(240,168,40,.8); }
+</style><style data-dc-reduced-motion="">@layer{@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-iteration-count:1!important;animation-timing-function:step-start!important;animation-timing-function:linear(0, 1 0.01%, 1)!important;}}:root[data-reduce-motion=true],:root[data-reduce-motion=true] *,:root[data-reduce-motion=true] *::before,:root[data-reduce-motion=true] *::after{animation-iteration-count:1!important;animation-timing-function:step-start!important;animation-timing-function:linear(0, 1 0.01%, 1)!important;}}</style><meta content="Castings abiertos y cómo postular actores del catálogo de ActingLinks." name="description"/><link href="https://actinglinks.com/castings/" rel="canonical"/><link href="../assets/fb13e774c8ff701c4b8d868fa99838b4.png" rel="icon" type="image/png"/><meta content="website" property="og:type"/><meta content="ActingLinks — Castings" property="og:title"/><meta content="Castings abiertos y cómo postular actores del catálogo de ActingLinks." property="og:description"/><meta content="https://actinglinks.com/castings/" property="og:url"/><meta content="https://actinglinks.com/assets/og-actinglinks.jpg" property="og:image"/><meta content="es_MX" property="og:locale"/><meta content="ActingLinks" property="og:site_name"/><meta content="summary_large_image" name="twitter:card"/><meta content="ActingLinks — Castings" name="twitter:title"/><meta content="Castings abiertos y cómo postular actores del catálogo de ActingLinks." name="twitter:description"/><meta content="https://actinglinks.com/assets/og-actinglinks.jpg" name="twitter:image"/></head><body><div id="dc-root"><div class="sc-host" data-sc-name="Castings"><div data-dc-tpl="3" id="top" style="width: 100%; max-width: 1440px; min-height: 100vh; margin: 0px auto; box-sizing: border-box; display: flex; flex-direction: column; overflow: visible;">
+<header class="al-nav" data-dc-tpl="4">
+<input class="al-nav-check" data-dc-tpl="5" id="al-nav-toggle" type="checkbox"/>
+<a class="al-nav-logo" data-dc-tpl="6" href="/"><img alt="ActingLinks" data-dc-tpl="7" src="../assets/fb13e774c8ff701c4b8d868fa99838b4.png"/></a>
+<ul class="al-nav-links" data-dc-tpl="8">
+<li data-dc-tpl="9"><a data-dc-tpl="10" href="Main.dc.html#elenco">
+<svg data-dc-tpl="11" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17"><circle cx="9" cy="8" data-dc-tpl="12" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" data-dc-tpl="13"></path><circle cx="17" cy="9" data-dc-tpl="14" r="2.4"></circle><path d="M15.5 14c2.5.3 4.5 2.3 4.8 4.8" data-dc-tpl="15"></path></svg>
+<span data-dc-tpl="16">Talento</span>
+</a></li>
+<li data-dc-tpl="17"><a class="is-current" data-dc-tpl="18" href="/castings/">
+<svg data-dc-tpl="19" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17"><path d="M14.5 3.5 9.5 8.5l-5.6 1.3a1 1 0 0 0-.5 1.7l4 4-1.1 5a1 1 0 0 0 1.5 1l4.6-2.7 4.6 2.7a1 1 0 0 0 1.5-1l-1.1-5 4-4a1 1 0 0 0-.5-1.7L15.5 8.5Z" data-dc-tpl="20"></path></svg>
+<span data-dc-tpl="21">Castings</span>
+</a></li>
+<li data-dc-tpl="22"><a data-dc-tpl="23" href="/quiero-mi-actinglink/">
+<svg data-dc-tpl="24" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17"><circle cx="12" cy="12" data-dc-tpl="25" r="9"></circle><path d="M12 8v8M8 12h8" data-dc-tpl="26"></path></svg>
+<span data-dc-tpl="27">Quiero mi ActingLink</span>
+</a></li>
+</ul>
+<label aria-label="Abrir menú" class="al-nav-burger" data-dc-tpl="28" for="al-nav-toggle">
+<svg class="icon-burger" data-dc-tpl="29" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M4 7h16M4 12h16M4 17h16" data-dc-tpl="30"></path></svg>
+<svg class="icon-close" data-dc-tpl="31" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6 6 18" data-dc-tpl="32"></path></svg>
+</label>
+</header>
+<div data-dc-tpl="33" style="position: relative; flex: 1 1 0%; min-height: 640px; background-color: rgb(26, 14, 42); background-image: var(--grain), radial-gradient(ellipse 90% 70% at 50% 30%, #2a1642 0%, #1a0e2a 45%, #0a0512 100%); background-repeat: repeat, no-repeat; background-blend-mode: soft-light, normal; display: flex; align-items: center; justify-content: center; padding: 120px 32px 80px; box-sizing: border-box;">
+<div data-dc-tpl="34" style="max-width: 620px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 26px;">
+<span class="cast-badge hover-float" data-dc-tpl="35" style="--dur: 5.2s;"><span class="dot" data-dc-tpl="36"></span>Próximamente — Enero 2027</span>
+<h1 data-dc-tpl="37" style='margin: 0px; font-family: "Special Elite", cursive; font-weight: 400; color: rgb(255, 255, 255); line-height: 1.3; font-size: clamp(1.7rem, 4vw, 2.5rem);'>El casting que llega antes de que lo busques.</h1>
+<p data-dc-tpl="38" style='margin: 0px; max-width: 480px; text-align: justify; font-family: "Courier Prime", monospace; font-size: 0.92rem; line-height: 1.65; color: rgb(217, 195, 208);'>Aquí vamos a publicar oportunidades reales: proyectos que buscan actores. Una sección donde el talento de <span data-dc-tpl="39" style="color: rgb(240, 168, 40); text-shadow: rgba(240, 168, 40, 0.6) 0px 0px 16px;">ActingLinks</span> encuentra trabajo real.</p>
+<p data-dc-tpl="40" style='margin: 0px; text-align: center; font-family: "Courier Prime", monospace; font-size: 0.92rem; font-style: italic; color: rgb(232, 96, 0);'>Abre en enero de 2027.</p>
+<div class="btn-wrap primary" data-dc-tpl="41" style="display: inline-flex; position: relative; overflow: hidden; cursor: pointer; margin-top: 6px;">
+<span class="btn-icon" data-dc-tpl="42" style="width: 44px; display: flex; align-items: center; justify-content: center; font-size: 1.05rem; background: rgb(240, 168, 40); color: rgb(26, 8, 24); flex-shrink: 0;">▸</span>
+<a class="btn" data-dc-tpl="43" href="Main.dc.html#elenco" style='padding: 14px 24px; font-size: 0.95rem; font-family: "Special Elite", cursive; background: transparent; color: rgb(255, 248, 246); border-width: 2px 2px 2px medium; border-style: solid solid solid none; border-color: rgb(232, 96, 0) rgb(232, 96, 0) rgb(232, 96, 0) currentcolor; border-image: none;'>Ver elenco mientras tanto</a>
+</div>
+</div>
+</div>
+<div data-dc-tpl="44" id="contacto" style='background: rgb(18, 8, 31); padding: 24px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; font-family: "Courier Prime", monospace; font-size: 11px; color: rgb(140, 122, 148);'>
+<div data-dc-tpl="45">Monty Experience — <a data-dc-tpl="46" href="https://wa.me/525570533742" rel="noopener" style="color: rgb(140, 122, 148); text-decoration: underline;" target="_blank">WhatsApp</a> · <a data-dc-tpl="47" href="/politica-de-privacidad/" style="color: rgb(140, 122, 148); text-decoration: underline;">Política de privacidad</a></div>
+<div data-dc-tpl="48"><a data-dc-tpl="49" href="https://instagram.com/montydesant_fm" rel="noopener" style="color: rgb(140, 122, 148); text-decoration: underline;" target="_blank">Instagram @montydesant_fm</a></div>
+</div></div></div></div></body></html>
