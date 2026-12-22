@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>ActingLinks — Quiero mi ActingLink</title><link data-dc-tpl="1" href="https://fonts.googleapis.com/css2?family=Special+Elite&amp;family=Courier+Prime:wght@400;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/><style data-dc-design-system-vars="">@layer{:root{--bg-stage:#1c0e2c;--surface-section-a:#170b28;--surface-section-b:#1a0e2a;--surface-section-c:#150b22;--surface-footer:#12081f;--surface-card:#0e0817;--surface-topbar:#0d0714;--gradient-deep:#0a0512;--surface-note:#fff8f6;--text-primary:#ffffff;--text-muted:#d9c3d0;--accent-signal:#fdc005;--accent-guide:#f68318;--shadow-tile:0 16px 34px rgba(0,0,0,.5);--shadow-logo:0 18px 40px rgba(0,0,0,.55);--shadow-gallery:0 26px 54px rgba(0,0,0,.55);--shadow-note:0 14px 30px rgba(0,0,0,.5);--space-1:6px;--space-2:9px;--space-3:22px;--space-4:24px;--space-5:28px;--space-6:32px;--space-section-x:72px;--space-section-y-desktop:96px;--space-section-y-mobile:64px;--space-card-padding:26px;--radius-xs:2px;--radius-sm:4px;--radius-md:6px;--radius-lg:14px;--radius-xl:16px;--radius-card:18px;--radius-pill:26px;--radius-circle:50%;--font-guion:'Special Elite', cursive;--font-bitacora:'Courier Prime', monospace;--font-cuerpo:'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;--text-h1:400 1.58rem/1.22 var(--font-guion);--text-h2:400 2.2rem/1.32 var(--font-guion);--text-cta:400 1.1rem/1.4 var(--font-guion);--text-eyebrow:400 0.72rem/1.4 var(--font-bitacora);--text-sub:400 0.84rem/1.5 var(--font-bitacora);--text-stat:400 1.05rem/1.4 var(--font-bitacora);--text-label:400 0.6rem/1.4 var(--font-bitacora);--text-body:400 0.86rem/1.75 var(--font-bitacora);}}</style><style data-dc-tpl="2">
+  html{ scroll-behavior: smooth; }
+  body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: #0a0512; color: #ffffff; }
+  a { color: inherit; text-decoration: none; }
+  @view-transition{ navigation: auto; }
+  ::view-transition-group(*){ animation-duration: .6s; animation-timing-function: cubic-bezier(.2,.8,.2,1); }
+  :root{
+    --grain: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHdpZHRoPScyMDAnIGhlaWdodD0nMjAwJz4KPGZpbHRlciBpZD0nbic+CjxmZVR1cmJ1bGVuY2UgdHlwZT0nZnJhY3RhbE5vaXNlJyBiYXNlRnJlcXVlbmN5PScwLjg1JyBudW1PY3RhdmVzPScyJyBzdGl0Y2hUaWxlcz0nc3RpdGNoJyByZXN1bHQ9J25vaXNlJy8+CjxmZUNvbG9yTWF0cml4IGluPSdub2lzZScgdHlwZT0nc2F0dXJhdGUnIHZhbHVlcz0nMCcgcmVzdWx0PSdncmF5Jy8+CjxmZUNvbXBvbmVudFRyYW5zZmVyIGluPSdncmF5Jz4KPGZlRnVuY1IgdHlwZT0nbGluZWFyJyBzbG9wZT0nMC4xNicgaW50ZXJjZXB0PScwLjQ2Jy8+CjxmZUZ1bmNHIHR5cGU9J2xpbmVhcicgc2xvcGU9JzAuMTYnIGludGVyY2VwdD0nMC40NicvPgo8ZmVGdW5jQiB0eXBlPSdsaW5lYXInIHNsb3BlPScwLjE2JyBpbnRlcmNlcHQ9JzAuNDYnLz4KPC9mZUNvbXBvbmVudFRyYW5zZmVyPgo8L2ZpbHRlcj4KPHJlY3Qgd2lkdGg9JzEwMCUnIGhlaWdodD0nMTAwJScgZmlsdGVyPSd1cmwoI24pJy8+Cjwvc3ZnPg==");
+  }
+  @keyframes btnGlow{ 0%,100%{ box-shadow:0 0 0 rgba(232,96,0,0); } 50%{ box-shadow:0 0 26px 2px rgba(232,96,0,.55); } }
+  @keyframes btnPulse{ 0%,100%{ transform:scale(1); } 50%{ transform:scale(1.035); } }
+  @keyframes btnShine{ 0%{ left:-60%; } 38%{ left:130%; } 100%{ left:130%; } }
+  .btn-wrap{ display:inline-flex; position:relative; overflow:hidden; cursor:pointer; }
+  .btn-wrap.primary{ animation:btnGlow 2.6s ease-in-out infinite, btnPulse 3.8s ease-in-out infinite; }
+  .btn-wrap.primary::after{ content:""; position:absolute; top:0; left:-60%; width:38%; height:100%; background:linear-gradient(115deg, rgba(255,255,255,0) 0%, rgba(255,255,255,.4) 50%, rgba(255,255,255,0) 100%); transform:skewX(-18deg); animation:btnShine 3.4s ease-in-out infinite; pointer-events:none; }
+  .btn-icon{ width:44px; display:flex; align-items:center; justify-content:center; font-size:1.05rem; background:#f0a828; color:#1a0818; flex-shrink:0; }
+  .btn{ padding:14px 24px; font-size:0.95rem; font-family:'Special Elite', cursive; background:transparent; color:#fff8f6; border:2px solid #e86000; border-left:none; cursor:pointer; }
+  .me-highlight{ font-family:'Special Elite',cursive; font-style:normal; color:#f0a828; text-shadow:0 0 16px rgba(240,168,40,.6); }
+  .al-nav{ position:fixed; z-index:120; top:14px; left:50%; translate:-50% 0; width:min(560px, calc(100% - 24px)); display:flex; align-items:center; gap:10px; padding:9px 10px 9px 18px; border-radius:26px; background:rgba(28,14,44,.55); -webkit-backdrop-filter:blur(20px) saturate(160%); backdrop-filter:blur(20px) saturate(160%); border:1px solid rgba(232,96,0,.35); box-shadow:0 16px 36px -16px rgba(0,0,0,.6), inset 0 1px 0 rgba(255,255,255,.06); transition:background .3s ease, border-radius .3s ease; }
+  .al-nav:has(.al-nav-check:checked){ background:rgba(17,9,28,.97); -webkit-backdrop-filter:blur(26px) saturate(160%); backdrop-filter:blur(26px) saturate(160%); border-radius:24px; }
+  .al-nav-check{ display:none; }
+  .al-nav-logo{ display:flex; align-items:center; text-decoration:none; flex:0 0 auto; white-space:nowrap; }
+  .al-nav-logo img{ display:block; height:34px; width:auto; }
+  .al-nav-links{ list-style:none; margin:0 auto 0 14px; padding:0; display:flex; align-items:center; gap:2px; overflow-x:auto; scrollbar-width:none; min-width:0; }
+  .al-nav-links::-webkit-scrollbar{ display:none; }
+  .al-nav-links li{ flex:0 0 auto; }
+  .al-nav-links a{ display:flex; align-items:center; gap:7px; padding:8px 11px; border-radius:999px; text-decoration:none; color:#d9c3d0; font-family:'Courier Prime',monospace; font-size:.68rem; letter-spacing:.03em; text-transform:uppercase; white-space:nowrap; transition:color .25s ease, background .25s ease; }
+  .al-nav-links a:hover{ color:#fff8f6; background:rgba(232,96,0,.16); }
+  .al-nav-links a svg{ flex:0 0 auto; }
+  .al-nav-links a.is-current{ color:#f0a828; background:rgba(232,96,0,.14); }
+  .al-nav-burger{ display:none; flex:0 0 auto; align-items:center; justify-content:center; width:38px; height:38px; border-radius:50%; cursor:pointer; background:rgba(232,96,0,.16); color:#fff8f6; margin-left:auto; }
+  .al-nav-burger .icon-close{ display:none; }
+  .al-nav-check:checked ~ .al-nav-burger .icon-burger{ display:none; }
+  .al-nav-check:checked ~ .al-nav-burger .icon-close{ display:block; }
+  @media (max-width:760px){
+    .al-nav{ flex-wrap:wrap; }
+    .al-nav-burger{ display:flex; }
+    .al-nav-links{ display:none; }
+    .al-nav-check:checked ~ .al-nav-links{ display:flex; flex-direction:column; align-items:stretch; order:3; flex:0 0 100%; width:100%; margin:10px 0 0 0; gap:2px; border-top:1px solid rgba(232,96,0,.25); padding-top:10px; }
+    .al-nav-check:checked ~ .al-nav-links a{ padding:12px 10px; gap:13px; font-size:.78rem; }
+  }
+  @media (max-width:520px){
+    .al-nav{ width:calc(100% - 16px); top:10px; padding:7px 8px 7px 14px; }
+  }
+  .ql-section{ position:relative; padding:64px 32px; box-sizing:border-box; }
+  .ql-copy{ max-width:560px; margin:0 auto; font-family:'Courier Prime',monospace; font-size:.92rem; line-height:1.68; color:#d9c3d0; text-align:justify; }
+</style><style data-dc-reduced-motion="">@layer{@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-iteration-count:1!important;animation-timing-function:step-start!important;animation-timing-function:linear(0, 1 0.01%, 1)!important;}}:root[data-reduce-motion=true],:root[data-reduce-motion=true] *,:root[data-reduce-motion=true] *::before,:root[data-reduce-motion=true] *::after{animation-iteration-count:1!important;animation-timing-function:step-start!important;animation-timing-function:linear(0, 1 0.01%, 1)!important;}}</style><meta content="¿Eres actor y quieres tu propio ActingLink? Así se arma tu perfil dentro del catálogo." name="description"/><link href="https://actinglinks.com/quiero-mi-actinglink/" rel="canonical"/><link href="../assets/fb13e774c8ff701c4b8d868fa99838b4.png" rel="icon" type="image/png"/><meta content="website" property="og:type"/><meta content="ActingLinks — Quiero mi ActingLink" property="og:title"/><meta content="¿Eres actor y quieres tu propio ActingLink? Así se arma tu perfil dentro del catálogo." property="og:description"/><meta content="https://actinglinks.com/quiero-mi-actinglink/" property="og:url"/><meta content="https://actinglinks.com/assets/og-actinglinks.jpg" property="og:image"/><meta content="es_MX" property="og:locale"/><meta content="ActingLinks" property="og:site_name"/><meta content="summary_large_image" name="twitter:card"/><meta content="ActingLinks — Quiero mi ActingLink" name="twitter:title"/><meta content="¿Eres actor y quieres tu propio ActingLink? Así se arma tu perfil dentro del catálogo." name="twitter:description"/><meta content="https://actinglinks.com/assets/og-actinglinks.jpg" name="twitter:image"/></head><body><div id="dc-root"><div class="sc-host" data-sc-name="QuieroMiActingLink"><div data-dc-tpl="3" id="top" style="width: 100%; max-width: 1440px; margin: 0px auto; box-sizing: border-box; display: flex; flex-direction: column; overflow: visible;">
+<header class="al-nav" data-dc-tpl="4">
+<input class="al-nav-check" data-dc-tpl="5" id="al-nav-toggle" type="checkbox"/>
+<a class="al-nav-logo" data-dc-tpl="6" href="/"><img alt="ActingLinks" data-dc-tpl="7" src="../assets/fb13e774c8ff701c4b8d868fa99838b4.png"/></a>
+<ul class="al-nav-links" data-dc-tpl="8">
+<li data-dc-tpl="9"><a data-dc-tpl="10" href="Main.dc.html#elenco">
+<svg data-dc-tpl="11" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17"><circle cx="9" cy="8" data-dc-tpl="12" r="3"></circle><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" data-dc-tpl="13"></path><circle cx="17" cy="9" data-dc-tpl="14" r="2.4"></circle><path d="M15.5 14c2.5.3 4.5 2.3 4.8 4.8" data-dc-tpl="15"></path></svg>
+<span data-dc-tpl="16">Talento</span>
+</a></li>
+<li data-dc-tpl="17"><a data-dc-tpl="18" href="/castings/">
+<svg data-dc-tpl="19" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17"><path d="M14.5 3.5 9.5 8.5l-5.6 1.3a1 1 0 0 0-.5 1.7l4 4-1.1 5a1 1 0 0 0 1.5 1l4.6-2.7 4.6 2.7a1 1 0 0 0 1.5-1l-1.1-5 4-4a1 1 0 0 0-.5-1.7L15.5 8.5Z" data-dc-tpl="20"></path></svg>
+<span data-dc-tpl="21">Castings</span>
+</a></li>
+<li data-dc-tpl="22"><a class="is-current" data-dc-tpl="23" href="/quiero-mi-actinglink/">
+<svg data-dc-tpl="24" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" viewbox="0 0 24 24" width="17"><circle cx="12" cy="12" data-dc-tpl="25" r="9"></circle><path d="M12 8v8M8 12h8" data-dc-tpl="26"></path></svg>
+<span data-dc-tpl="27">Quiero mi ActingLink</span>
+</a></li>
+</ul>
+<label aria-label="Abrir menú" class="al-nav-burger" data-dc-tpl="28" for="al-nav-toggle">
+<svg class="icon-burger" data-dc-tpl="29" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M4 7h16M4 12h16M4 17h16" data-dc-tpl="30"></path></svg>
+<svg class="icon-close" data-dc-tpl="31" fill="none" height="20" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="20"><path d="M6 6l12 12M18 6 6 18" data-dc-tpl="32"></path></svg>
+</label>
+</header>
+<div class="ql-section" data-dc-tpl="33" style="background-color: rgb(26, 14, 42); background-image: var(--grain), radial-gradient(ellipse 90% 70% at 50% 30%, #2a1642 0%, #1a0e2a 45%, #0a0512 100%); background-repeat: repeat, no-repeat; background-blend-mode: soft-light, normal; display: flex; flex-direction: column; align-items: center; gap: 30px; padding-top: 140px;">
+<h1 data-dc-tpl="34" style='margin: 0px; max-width: 680px; text-align: center; font-family: "Special Elite", cursive; font-weight: 400; color: rgb(255, 255, 255); line-height: 1.45; font-size: clamp(1.5rem, 3.4vw, 2.2rem);'>Tu lugar en ActingLinks empieza en una sesión con<br data-dc-tpl="35"/><span class="me-highlight" data-dc-tpl="36">Monty Experience</span>.</h1>
+<figure data-dc-tpl="37" style="margin: 0px; display: flex; flex-direction: column; align-items: center; gap: 12px;">
+<svg aria-label="Triángulo que representa las tres piezas de cada perfil: imagen, estrategia y corazón, trabajadas en una sesión de Monty Experience." data-dc-tpl="38" height="216" role="img" viewbox="0 0 300 270" width="240">
+<polygon data-dc-tpl="39" fill="none" points="150,40 60,220 240,220" stroke="#f0a828" stroke-linejoin="round" stroke-width="6"></polygon>
+<text data-dc-tpl="40" fill="#f0a828" font-family="'Special Elite',cursive" font-size="16" text-anchor="middle" x="150" y="24">Estrategia</text>
+<text data-dc-tpl="41" fill="#f0a828" font-family="'Special Elite',cursive" font-size="16" text-anchor="start" x="18" y="246">Imagen</text>
+<text data-dc-tpl="42" fill="#f0a828" font-family="'Special Elite',cursive" font-size="16" text-anchor="end" x="282" y="246">Corazón</text>
+</svg>
+<figcaption data-dc-tpl="43" style='font-family: "Courier Prime", monospace; font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: rgb(140, 122, 148);'>Las tres piezas de cada perfil en ActingLinks</figcaption>
+</figure>
+<p class="ql-copy" data-dc-tpl="44">Esas tres piezas se trabajan en una sesión de <span class="me-highlight" data-dc-tpl="45">Monty Experience</span>, y de ahí nace también tu lugar aquí.</p>
+</div>
+<div class="ql-section" data-dc-tpl="46" style="background-color: rgb(21, 11, 34); background-image: var(--grain), radial-gradient(ellipse 90% 70% at 50% 30%, #2a1642 0%, #150b22 45%, #0a0512 100%); background-repeat: repeat, no-repeat; background-blend-mode: soft-light, normal; display: flex; flex-direction: column; align-items: center; gap: 24px;">
+<p class="ql-copy" data-dc-tpl="47">Una plataforma sin filtro se llena rápido y pierde su valor: entra cualquiera, y el catálogo deja de servir para algo. Aquí llegan actores que ya saben cómo mover las piezas frente a cámara y qué fotos los representan de verdad. Por eso, hoy, la sesión con <span class="me-highlight" data-dc-tpl="48">Monty Experience</span> es el filtro.</p>
+<p class="ql-copy" data-dc-tpl="49">A partir de febrero de 2027 se abre un camino aparte para quien solo busca el ActingLink, SIN PASAR POR LA SESIÓN COMPLETA. Mientras tanto, la entrada sigue siendo una sola: <span class="me-highlight" data-dc-tpl="50">Monty Experience</span>.</p>
+</div>
+<div class="ql-section" data-dc-tpl="51" style="background-color: rgb(26, 14, 42); background-image: var(--grain), radial-gradient(ellipse 90% 70% at 50% 30%, #2a1642 0%, #1a0e2a 45%, #0a0512 100%); background-repeat: repeat, no-repeat; background-blend-mode: soft-light, normal; display: flex; flex-direction: column; align-items: center; gap: 26px; text-align: center;">
+<h2 data-dc-tpl="52" style='margin: 0px; max-width: 520px; font-family: "Special Elite", cursive; font-weight: 400; font-size: clamp(1.4rem, 3vw, 2rem); line-height: 1.32; color: rgb(255, 255, 255);'>¿Te interesa ser parte de esta experiencia?</h2>
+<div class="btn-wrap primary" data-dc-tpl="53">
+<span class="btn-icon" data-dc-tpl="54">▸</span>
+<a class="btn" data-dc-tpl="55" href="https://montyexperience.com" rel="noopener" target="_blank">Quiero mi Monty Experience</a>
+</div>
+</div>
+<div data-dc-tpl="56" id="contacto" style='background: rgb(18, 8, 31); padding: 24px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 24px; font-family: "Courier Prime", monospace; font-size: 11px; color: rgb(140, 122, 148);'>
+<div data-dc-tpl="57">Monty Experience — <a data-dc-tpl="58" href="https://wa.me/525570533742" rel="noopener" style="color: rgb(140, 122, 148); text-decoration: underline;" target="_blank">WhatsApp</a> · <a data-dc-tpl="59" href="/politica-de-privacidad/" style="color: rgb(140, 122, 148); text-decoration: underline;">Política de privacidad</a></div>
+<div data-dc-tpl="60"><a data-dc-tpl="61" href="https://instagram.com/montydesant_fm" rel="noopener" style="color: rgb(140, 122, 148); text-decoration: underline;" target="_blank">Instagram @montydesant_fm</a></div>
+</div></div></div></div></body></html>
