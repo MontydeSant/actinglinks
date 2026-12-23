@@ -1,6 +1,8 @@
 /assets/fff802d7212b8bd271da9bb27a607738.pdf
   Content-Disposition: attachment; filename="CV_Xiomara_Robles.pdf"
+  Content-Type: application/octet-stream
 
 /assets/*.pdf
   Content-Disposition: attachment
+  Content-Type: application/octet-stream
 
